@@ -1,0 +1,68 @@
+﻿<Window x:Class="project_V3.SingUp"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:project_V3"
+        mc:Ignorable="d"
+        Title="Sign Up" Height="620" Width="500">
+
+    <Window.Background>
+        <ImageBrush ImageSource="https://img.pikbest.com/ai/illus_our/20230428/24662fd90aceeb3fc6fbaf4ac2b2c8c9.jpg!w700wp"/>
+    </Window.Background>
+
+    <Grid>
+        <StackPanel Width="400">
+            <TextBlock Text="Sign Up" Foreground="White" FontSize="24" FontWeight="Bold" 
+                               HorizontalAlignment="Center" Margin="0,0,0,20" />
+
+                    <StackPanel Margin="0,0,0,10">
+                <TextBlock Text="Username:" Margin="0,0,0,5" Foreground="White"/>
+                        <TextBox x:Name="UsernameTextBox" Height="30"/>
+                    </StackPanel>
+
+                    <StackPanel Margin="0,0,0,10">
+                <TextBlock Text="Name:" Margin="0,0,0,5" Foreground="White"/>
+                        <TextBox x:Name="NameTextBox" Height="30"/>
+                    </StackPanel>
+
+                    <StackPanel Margin="0,0,0,10">
+                <TextBlock Text="Contact Name:" Margin="0,0,0,5" Foreground="White"/>
+                        <TextBox x:Name="ContactNameTextBox" Height="30"/>
+                    </StackPanel>
+
+                    <StackPanel Margin="0,0,0,10">
+                <TextBlock Text="Address:" Margin="0,0,0,5" Foreground="White"/>
+                        <TextBox x:Name="AddressTextBox" Height="30"/>
+                    </StackPanel>
+
+                    <StackPanel Margin="0,0,0,10">
+                <TextBlock Text="Email:" Margin="0,0,0,5" Foreground="White"/>
+                        <TextBox x:Name="EmailTextBox" Height="30"/>
+                    </StackPanel>
+
+                    <StackPanel Margin="0,0,0,10">
+                <TextBlock Text="Phone Number:" Margin="0,0,0,5" Foreground="White"/>
+                        <TextBox x:Name="PhoneNumberTextBox" Height="30"/>
+                    </StackPanel>
+
+                    <StackPanel Margin="0,0,0,10">
+                <TextBlock Text="Password:" Margin="0,0,0,5" Foreground="White"/>
+                        <PasswordBox x:Name="PasswordBox" Height="30"/>
+                    </StackPanel>
+
+                    <StackPanel Margin="0,0,0,20">
+                <TextBlock Text="Confirm Password:" Margin="0,0,0,5" Foreground="White"/>
+                        <PasswordBox x:Name="ConfirmPasswordBox" Height="30"/>
+                    </StackPanel>
+
+                    <!-- New StackPanel for buttons -->
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                        <Button Content="Login" Width="100" Height="35" Margin="5" Click="Button_Click"/>
+                        <Button Content="Sign Up" Width="100" Height="35" Margin="5" Click="Button_Click_1"/>
+                    </StackPanel>
+                </StackPanel>
+           
+        </Grid>
+   
+</Window>

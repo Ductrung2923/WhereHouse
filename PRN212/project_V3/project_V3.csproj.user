@@ -1,0 +1,154 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <ApplicationDefinition Update="App.xaml">
+      <SubType>Designer</SubType>
+    </ApplicationDefinition>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Update="AbortInbound.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="ApproveInbound.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="ApproveOutbound.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Bill.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="BillInbound.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="CompleteInbound.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="CompleteOutbound.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="ConfirmOutbound.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="HomeCenter.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="HomePartner.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="InboundPart.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Isactive.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Keeper.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="ListinboundPart.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="ListOutboundPart.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Login.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="OutboundPart.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="ProcessingInbound.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="ProsessingOutbound.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="SingUp.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="updateZoneIn.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="UserCenter.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Zone.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="AbortInbound.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="ApproveInbound.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="ApproveOutbound.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Bill.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="BillInbound.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="CompleteInbound.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="CompleteOutbound.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="ConfirmOutbound.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="HomeCenter.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="HomePartner.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="InboundPart.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Isactive.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Keeper.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="ListinboundPart.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="ListOutboundPart.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Login.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="MainWindow.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="OutboundPart.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="ProcessingInbound.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="ProsessingOutbound.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="SingUp.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="updateZoneIn.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="UserCenter.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Zone.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+  </ItemGroup>
+</Project>

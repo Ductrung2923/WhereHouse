@@ -1,0 +1,78 @@
+﻿using System;
+using System.Linq;
+using System.Windows;
+using System.Windows.Controls;
+using project_V3.Models; 
+
+namespace project_V3
+{
+    public partial class ApproveInbound : Window
+    {
+        public ApproveInbound()
+        {
+            InitializeComponent();
+            LoadData();
+            ListInboundCPXDataGrid.SelectionChanged += OutboundDataGrid_SelectionChanged;
+        }
+
+        private void LoadData()
+        {
+            try
+            {
+                using (var context = new SwpV12Context())
+                {
+                    var data = context.Orders
+                        .Where(o => o.OrderType == "Nhập kho" && o.OrderStatus == "Đã phê duyệt")
+                        .Select(o => new
+                        {
+                            o.OrderId,
+                            o.PartnerId,
+                            o.ProductId,
+                            o.Product.ProductName,
+                            o.Product.Description,
+                            o.Product.Quantity,
+                            o.Product.UnitPrice,
+                            o.OrderType,
+                            o.OrderStatus,
+                            o.CreatedAt,
+                            o.UpdatedAt,
+                            o.ZoneId
+                        })
+                        .ToList();
+
+                    ListInboundCPXDataGrid.ItemsSource = data;
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Error: {ex.Message}");
+            }
+        }
+
+        private void OutboundDataGrid_SelectionChanged(object sender, SelectionChangedEventArgs e)
+        {
+            if (ListInboundCPXDataGrid.SelectedItem != null)
+            {
+                dynamic selectedRow = ListInboundCPXDataGrid.SelectedItem;
+
+                ProductNameTextBox.Text = selectedRow.ProductName?.ToString();
+                DescriptionTextBox.Text = selectedRow.Description?.ToString();
+                QuantityTextBox.Text = selectedRow.Quantity?.ToString();
+                UnitPriceTextBox.Text = selectedRow.UnitPrice?.ToString();
+                IDParrtTextBox.Text = selectedRow.PartnerId?.ToString();
+                IDProductTextBox.Text = selectedRow.ProductId?.ToString();
+                IDZoneTextBox.Text = selectedRow.ZoneId?.ToString();
+            }
+            else
+            {
+                ProductNameTextBox.Clear();
+                DescriptionTextBox.Clear();
+                QuantityTextBox.Clear();
+                UnitPriceTextBox.Clear();
+                IDParrtTextBox.Clear();
+                IDProductTextBox.Clear();
+                IDZoneTextBox.Clear();
+            }
+        }
+    }
+}

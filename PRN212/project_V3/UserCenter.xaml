@@ -1,0 +1,25 @@
+﻿<Window x:Class="project_V3.UserCenter"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:project_V3"
+        mc:Ignorable="d"
+        Title="UserCenter" Height="450" Width="800">
+    <Grid>
+        <Label Content="User Partner" FontSize="30" FontWeight="Bold" Margin="10,28,544,342"/>
+
+
+        <DataGrid x:Name="listOutbound" AutoGenerateColumns="False" Margin="10,110,10,10" SelectionMode="Single" SelectionUnit="FullRow" >
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID Partner" Binding="{Binding PartnerID}" Width="100" IsReadOnly="True"/>
+                <DataGridTextColumn Header="Partner Name" Binding="{Binding PartnerName}" Width="150" IsReadOnly="True"/>
+                <DataGridTextColumn Header="Contact Partner" Binding="{Binding ContactName}" Width="150" IsReadOnly="True"/>
+                <DataGridTextColumn Header="Email" Binding="{Binding Email}" Width="150" IsReadOnly="True"/>
+                <DataGridTextColumn Header="Phone Number" Binding="{Binding PhoneNumber}" Width="100" IsReadOnly="True"/>
+                <DataGridTextColumn Header="Address" Binding="{Binding Address}" Width="150" IsReadOnly="True"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+    </Grid>
+</Window>

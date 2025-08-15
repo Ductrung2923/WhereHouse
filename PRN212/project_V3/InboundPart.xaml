@@ -1,0 +1,111 @@
+﻿<Window x:Class="project_V3.InboundPart"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:project_V3"
+        mc:Ignorable="d"
+        Title="InboundPart" Height="533" Width="838">
+    <Window.Resources>
+        <Style TargetType="TextBlock">
+            <Setter Property="FontFamily" Value="Segoe UI" />
+            <Setter Property="Margin" Value="5" />
+        </Style>
+        <Style TargetType="TextBox">
+            <Setter Property="FontFamily" Value="Segoe UI" />
+            <Setter Property="Margin" Value="5" />
+            <Setter Property="Padding" Value="5" />
+        </Style>
+        <Style TargetType="ComboBox">
+            <Setter Property="FontFamily" Value="Segoe UI" />
+            <Setter Property="Margin" Value="5" />
+            <Setter Property="Padding" Value="5" />
+        </Style>
+        <Style TargetType="Button">
+            <Setter Property="FontFamily" Value="Segoe UI" />
+            <Setter Property="Margin" Value="5" />
+            <Setter Property="Padding" Value="10,5" />
+            <Setter Property="Background" Value="CornflowerBlue" />
+            <Setter Property="Foreground" Value="White" />
+        </Style>
+        <Style TargetType="DataGrid">
+            <Setter Property="Margin" Value="5" />
+            <Setter Property="AutoGenerateColumns" Value="False" />
+            <Setter Property="Background" Value="White" />
+        </Style>
+        <Style TargetType="Border">
+            <Setter Property="CornerRadius" Value="5" />
+            <Setter Property="BorderBrush" Value="CornflowerBlue" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="Padding" Value="10" />
+            <Setter Property="Margin" Value="10" />
+        </Style>
+    </Window.Resources>
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="Create Order Inbound" FontSize="20" FontWeight="Bold" Margin="0 0 0 20" HorizontalAlignment="Center" />
+
+        <Border Grid.Row="1" Grid.ColumnSpan="2">
+            <StackPanel>
+                <StackPanel Orientation="Horizontal">
+                    <TextBlock Text="ID Partner:" Width="100" VerticalAlignment="Center" />
+                    <TextBox x:Name="IDpartner" Width="200" IsReadOnly="True" />
+                </StackPanel>
+
+                <StackPanel Orientation="Horizontal">
+                    <TextBlock Text="Loại Đơn Hàng:" Width="100" VerticalAlignment="Center" />
+                    <ComboBox Width="250">
+                        <ComboBoxItem Content="Nhập kho" IsSelected="True" />
+                    </ComboBox>
+                </StackPanel>
+                
+                <StackPanel Orientation="Horizontal">
+                    <TextBlock Text="Trạng Thái" Width="100" VerticalAlignment="Center" />
+                    <ComboBox Width="250">
+                        <ComboBoxItem Content="Chờ phê duyệt" IsSelected="True" />
+                    </ComboBox>
+                </StackPanel>
+
+            </StackPanel>
+        </Border>
+
+        <TextBlock Grid.Row="2" Text="Detail Product" FontSize="16" FontWeight="Bold" Margin="0 20 0 10" HorizontalAlignment="Center" />
+
+        <Border Grid.Row="3" Grid.ColumnSpan="2">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+                <TextBlock Grid.Row="0" Grid.Column="0" Text="Product Name" FontWeight="Bold" Background="CornflowerBlue" Padding="5" TextAlignment="Center" Foreground="White"/>
+                <TextBlock Grid.Row="0" Grid.Column="1" Text="Description" FontWeight="Bold" Background="CornflowerBlue" Padding="5" TextAlignment="Center" Foreground="White"/>
+                <TextBlock Grid.Row="0" Grid.Column="2" Text="Quantity" FontWeight="Bold" Background="CornflowerBlue" Padding="5" TextAlignment="Center" Foreground="White"/>
+                <TextBlock Grid.Row="0" Grid.Column="3" Text="UnitPrice" FontWeight="Bold" Background="CornflowerBlue" Padding="5" TextAlignment="Center" Foreground="White"/>
+
+                <TextBox x:Name="txtProductName" Grid.Row="1" Grid.Column="0" />
+                <TextBox x:Name="txtDescription" Grid.Row="1" Grid.Column="1" />
+                <TextBox x:Name="txtQuantity" Grid.Row="1" Grid.Column="2" />
+                <TextBox x:Name="txtUnitPrice" Grid.Row="1" Grid.Column="3" />
+            </Grid>
+        </Border>
+
+        <Button Grid.Row="6" Content="Create" HorizontalAlignment="Right" Width="100" Click="Button_Click" />
+    </Grid>
+</Window>

@@ -1,0 +1,18 @@
+{
+  "exclude": [
+    "**/bin",
+    "**/bower_components",
+    "**/jspm_packages",
+    "**/node_modules",
+    "**/obj",
+    "**/platforms"
+  ],
+
+  "ConnectionStrings": {
+    "MyContr": "Server=DESKTOP-UBB3LO2;Database=SWP_V12;User=sa;Password=123;Trusted_Connection=SSPI;Encrypt=false;TrustServerCertificate=true"
+  }
+
+
+}
+
+
